@@ -235,6 +235,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0396-rotate-function](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0396-rotate-function) |
@@ -459,6 +460,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0048-rotate-image) |
+| [0070-climbing-stairs](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0396-rotate-function](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0396-rotate-function) |
 | [0441-arranging-coins](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0441-arranging-coins) |
@@ -761,4 +763,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0207-course-schedule) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Nasir3535/LeetCode-Solution/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
