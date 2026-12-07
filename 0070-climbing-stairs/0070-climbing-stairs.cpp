@@ -3,14 +3,14 @@ public:
     int climbStairs(int n) {
         if(n<=3) return n;
         
-        vector<int>v(n+1,1);
-        v[2]=2;
-        v[3]=3;
+        int a=2;
+        int b=3;
         for(int i=4;i<=n;i++){
-            v[i] = v[i-1]+v[i-2]; 
+            int c=a+b;
+            a=b;
+            b=c;
         }
-        return v[n];
-
+        return b;
         
     }
 };
